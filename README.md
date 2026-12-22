@@ -15,7 +15,8 @@ M.Tech (Computer Science & Engineering) student at DES Pune University with a pa
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=AniketFirke&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
-https://github.githubassets.com/assets/pair-extraordinaire-default-579438a20e01.png
+<img width="296" height="296" alt="image" src="https://github.com/user-attachments/assets/712028ba-1354-43c5-98fe-5a638135845c" />
+pair-extraordinaire
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
