@@ -70,6 +70,7 @@ I am a highly motivated <b>AWS Cloud</b>, <b>DevOps</b> professional with hands-
 
 ---
 
+<h3 align="center">✨ GitHub Trophies ✨</h3>
 <p align="center">
   <img src="https://github-profile-trophy-mu.vercel.app/?username=AniketFirke&theme=cobalt&no-frame=true&no-bg=true&margin-w=15" alt="GitHub Trophies" />
 </p>
