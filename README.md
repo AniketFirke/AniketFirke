@@ -13,12 +13,9 @@
 
 ---
 
-<p align="center">I am a highly motivated AWS Cloud, DevOps professional with hands-on knowledge of AWS services, Linux administration, 
-cloud infrastructure, and automation. Currently pursuing an M.Tech in Computer Science & Engineering at DES Pune 
-University, I am continuously enhancing my technical skills through practical learning and real-world projects. I have a strong 
-foundation in cloud computing, CI/CD, troubleshooting, and technical support. With a passion for innovation and continuous 
-improvement, I am eager to contribute to a forward-thinking organization. My career goal is to excel in Cloud Computing, 
-DevOps, Linux System Administration, and Cloud Technical Support. </p>
+<p align="justify">
+I am a highly motivated <b>AWS Cloud</b>, <b>DevOps</b> professional with hands-on knowledge of AWS services, Linux administration, cloud infrastructure, and automation. Currently pursuing an <b>M.Tech</b> in Computer Science & Engineering at <b>DES Pune University</b>, I am continuously enhancing my technical skills through practical learning and real-world projects. I have a strong foundation in cloud computing, CI/CD, troubleshooting, and technical support. With a passion for innovation and continuous improvement, I am eager to contribute to a forward-thinking organization. My career goal is to excel in Cloud Computing, DevOps, Linux System Administration, and Cloud Technical Support.
+</p>
 
 ---
 
