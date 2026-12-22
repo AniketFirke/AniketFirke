@@ -11,7 +11,11 @@
 
 <p align="center"><img src="https://komarev.com/ghpvc/?username=AniketFirke&color=11d452&style=for-the-badge" alt="Visitor Badge" /></p>
 
+---
+
 <p align="center">M.Tech (Computer Science & Engineering) student at DES Pune University with a passion for Cloud Computing, DevOps, and Software Development. I enjoy building scalable applications, automating deployments, and continuously learning emerging technologies. My interests include AWS, Docker, Kubernetes, Jenkins, Linux, CI/CD, and modern software engineering practices. I'm always eager to collaborate, learn, and contribute to impactful technology solutions.</p>
+
+---
 
 <h3 align="center">✨ My Toolbox ✨</h3>
 <p align="center">
@@ -62,17 +66,26 @@
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
 </p>
 
+---
+
 <p align="center">
   <img src="https://github-profile-trophy-mu.vercel.app/?username=AniketFirke&theme=cobalt&no-frame=true&no-bg=true&margin-w=15" alt="GitHub Trophies" />
 </p>
 
+---
+
 <p align="center">
   <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=AniketFirke&show_icons=true&theme=cobalt" alt="GitHub Stats" />
+
   <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=AniketFirke&layout=compact&theme=cobalt" alt="Top Languages" />
 </p>
+
+---
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=AniketFirke&theme=cobalt" alt="GitHub Streak" />
 </p>
+
+---
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:11d452,100:0d1117&height=100&section=header&text=Thanks%20for%20visiting!%20%E2%AD%90&fontSize=40&fontColor=ffffff&animation=fadeIn" width="100%" alt="banner" />
