@@ -13,7 +13,12 @@
 
 ---
 
-<p align="center">M.Tech (Computer Science & Engineering) student at DES Pune University with a passion for Cloud Computing, DevOps, and Software Development. I enjoy building scalable applications, automating deployments, and continuously learning emerging technologies. My interests include AWS, Docker, Kubernetes, Jenkins, Linux, CI/CD, and modern software engineering practices. I'm always eager to collaborate, learn, and contribute to impactful technology solutions.</p>
+<p align="center">I am a highly motivated AWS Cloud, DevOps professional with hands-on knowledge of AWS services, Linux administration, 
+cloud infrastructure, and automation. Currently pursuing an M.Tech in Computer Science & Engineering at DES Pune 
+University, I am continuously enhancing my technical skills through practical learning and real-world projects. I have a strong 
+foundation in cloud computing, CI/CD, troubleshooting, and technical support. With a passion for innovation and continuous 
+improvement, I am eager to contribute to a forward-thinking organization. My career goal is to excel in Cloud Computing, 
+DevOps, Linux System Administration, and Cloud Technical Support. </p>
 
 ---
 
